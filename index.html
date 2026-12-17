@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CYUMUGISHA Naome · 26RP01416</title>
+<meta name="claude:search" content="A simple index card page showing a student's name and registration number. It lists two question links that jump to sections of a notebook. Minimal centred card layout with light and dark colour schemes; also known as a cover page or notebook index.">
+
+<style>
+  :root { --bg:#f6f5f1; --card:#fff; --ink:#1c2321; --mute:#5f6b66; --line:#e3e1d9; --acc:#0f6b57; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141816; --card:#1c211f; --ink:#e9eeeb; --mute:#9aa6a0; --line:#2b322f; --acc:#4cc2a3; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+    background: var(--bg); color: var(--ink);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .card {
+    display: block; width: min(560px, 100%); padding: 48px 40px; text-align: center;
+    background: var(--card); border: 1px solid var(--line); border-top: 5px solid var(--acc);
+    border-radius: 14px; color: inherit;
+  }
+  .label { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); }
+  .name { margin: 6px 0 28px; font-size: clamp(28px, 6vw, 40px); font-weight: 700; letter-spacing: -.01em; line-height: 1.15; }
+  .reg { margin: 6px 0 0; font-size: clamp(24px, 5vw, 32px); font-weight: 600; color: var(--acc); letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+  .qs { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); }
+  .q { display: block; margin-top: 10px; font-size: 18px; font-weight: 600; color: var(--ink); text-decoration: none; }
+  .q:hover { color: var(--acc); text-decoration: underline; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="label">Name</div>
+    <div class="name">CYUMUGISHA Naome</div>
+    <div class="label">REG Number</div>
+    <div class="reg">26RP01416</div>
+    <div class="qs">
+      <div class="label">Questions</div>
+      <a class="q" href="Unsupervised.html#cell-id=034a5668-09ba-404a-a645-44343b073d5d">Question 1: Isoko customers</a>
+      <a class="q" href="Unsupervised.html#cell-id=b68b9342-c9c2-44d7-a62a-dd38eb8520c5">Question 2: Rwanda household energy</a>
+    </div>
+  </main>
+</body>
+</html>
